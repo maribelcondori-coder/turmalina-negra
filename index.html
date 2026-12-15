@@ -3,114 +3,249 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Turmalina Negra (Chorlo) - Maribel Condori Apaza</title>
+<title>Turmalina Negra (Chorlo) - Trabajo Final | Maribel Condori Apaza</title>
 <style>
-body{font-family:Arial,sans-serif;margin:0;background:#f4f4f4;color:#222;line-height:1.6}
-header{background:#0f2a44;color:white;padding:40px 20px;text-align:center}
-header h1{margin:0;font-size:38px}
-header p{color:#d4af37;font-size:18px}
-nav{background:#1a3a5f;padding:12px;text-align:center;position:sticky;top:0}
-nav a{color:white;text-decoration:none;margin:0 10px;font-weight:bold;font-size:14px}
-.container{max-width:900px;margin:20px auto;padding:0 20px}
-.card{background:white;padding:25px;border-radius:10px;margin-bottom:20px;box-shadow:0 2px 8px rgba(0,0,0,0.1)}
-h2{color:#0f2a44;border-bottom:3px solid #d4af37;padding-bottom:5px}
-img{width:100%;max-width:600px;display:block;margin:15px auto;border-radius:10px}
-table{width:100%;border-collapse:collapse;margin-top:10px}
-th,td{border:1px solid #ccc;padding:10px;text-align:left}
-th{background:#0f2a44;color:white}
-footer{background:#0f2a44;color:white;text-align:center;padding:20px;margin-top:20px}
+*{box-sizing:border-box}
+body{margin:0;font-family:'Segoe UI',Arial,sans-serif;background:#0b0b0e;color:#e8e8e8;line-height:1.7}
+a{color:#d4af37}
+header{background:linear-gradient(180deg,#000,#14141a);padding:50px 20px 30px;text-align:center;border-bottom:3px solid #d4af37}
+header .uni{color:#d4af37;letter-spacing:2px;font-size:13px;font-weight:bold}
+header h1{font-size:52px;margin:10px 0 5px;color:#fff;line-height:1}
+header h1 span{color:#d4af37}
+header p.sub{font-size:19px;color:#ccc}
+.badge{display:inline-block;background:#d4af37;color:#000;padding:6px 16px;border-radius:20px;font-weight:bold;font-size:13px;margin:5px}
+nav{background:#000;position:sticky;top:0;z-index:10;padding:14px;text-align:center;border-bottom:1px solid #333}
+nav a{color:#fff;text-decoration:none;margin:0 10px;font-size:13px;font-weight:bold}
+nav a:hover{color:#d4af37}
+.hero{max-width:1000px;margin:25px auto;padding:0 20px;display:grid;grid-template-columns:1.2fr 1fr;gap:20px;align-items:center}
+.hero img{width:100%;border-radius:14px;border:2px solid #d4af37;box-shadow:0 10px 30px rgba(0,0,0,.6)}
+.hero-text h2{font-size:28px;color:#fff;margin:0}
+.hero-text p{color:#bbb}
+.container{max-width:1000px;margin:0 auto;padding:0 20px 40px}
+.card{background:#16161c;border:1px solid #2a2a33;border-radius:14px;padding:28px;margin-bottom:22px}
+.card h2{color:#fff;border-left:5px solid #d4af37;padding-left:12px;margin-top:0;font-size:24px}
+.card h3{color:#d4af37;margin-top:22px}
+table{width:100%;border-collapse:collapse;margin-top:12px;font-size:14px}
+th,td{border:1px solid #333;padding:11px;text-align:left}
+th{background:#d4af37;color:#000}
+td{background:#1e1e26}
+.gallery{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:15px}
+figure{margin:0;background:#0f0f13;border:1px solid #2a2a33;border-radius:12px;overflow:hidden}
+figure img{width:100%;height:230px;object-fit:cover;display:block}
+figcaption{padding:12px;font-size:13px;color:#ccc}
+figcaption b{color:#fff;display:block;margin-bottom:4px}
+.callout{background:#1f1a08;border:1px solid #d4af37;border-radius:10px;padding:16px;margin:15px 0}
+.callout b{color:#d4af37}
+.pill{display:inline-block;background:#26262e;border:1px solid #444;padding:5px 12px;border-radius:20px;font-size:12px;margin:3px}
+.timeline{border-left:3px solid #d4af37;margin-left:10px;padding-left:20px}
+.timeline div{margin-bottom:16px}
+.timeline b{color:#fff}
+footer{background:#000;text-align:center;padding:25px;border-top:3px solid #d4af37;color:#aaa}
+@media(max-width:700px){.hero{grid-template-columns:1fr}header h1{font-size:34px}.gallery{grid-template-columns:1fr}nav a{display:inline-block;margin:5px}}
 </style>
 </head>
 <body>
 <header>
-<p>UNIVERSIDAD NACIONAL DEL ALTIPLANO - PUNO</p>
-<p>Facultad de Ingeniería Geológica y Metalúrgica - Ingeniería Geológica</p>
-<h1>TURMALINA NEGRA (CHORLO)</h1>
-<p>Mineral del grupo de la turmalina - Estudio mineralógico</p>
-<p style="color:white">Autora: Maribel Condori Apaza | Curso: Mineralogía | 2026</p>
+<div class="uni">UNIVERSIDAD NACIONAL DEL ALTIPLANO - PUNO</div>
+<div style="color:#ccc;font-size:14px">Facultad de Ingeniería Geológica y Metalúrgica • Escuela Profesional de Ingeniería Geológica</div>
+<h1>TURMALINA NEGRA <span>(CHORLO)</span></h1>
+<p class="sub">Estudio mineralógico, cristalográfico y petrogenético — Trabajo Final de Semestre</p>
+<span class="badge">Autora: Maribel Condori Apaza</span>
+<span class="badge">Curso: Mineralogía</span>
+<span class="badge">2026</span>
+<p style="font-size:13px;color:#888">Muestra de estudio: Cristal prismático de chorlo • Observación macroscópica y microscópica</p>
 </header>
 <nav>
 <a href="#intro">Introducción</a>
 <a href="#ficha">Ficha Técnica</a>
 <a href="#muestra">Mi Muestra</a>
+<a href="#galeria">Galería</a>
+<a href="#optica">Óptica</a>
 <a href="#genesis">Génesis</a>
 <a href="#yacimientos">Yacimientos</a>
-<a href="#usos">Usos</a>
+<a href="#metodo">Metodología</a>
 <a href="#conclusion">Conclusión</a>
 </nav>
+
+<div class="hero">
+<img src="turmalina.jpg" alt="Mi muestra de Turmalina Negra">
+<div class="hero-text">
+<h2>¿Por qué estudié este mineral?</h2>
+<p>La turmalina negra es la variedad más común del grupo de la turmalina y una de las que más se confunde en campo con biotita, hornblenda o augita. Elegí estudiarla porque es un <b style="color:#fff">mineral indicador</b>: donde hay chorlo, hubo boro, fluidos hidrotermales y pegmatitas. Aprender a reconocerla es clave para exploración minera y petrología.</p>
+<p><span class="pill">✔ Mineral indicador de boro</span> <span class="pill">✔ Pegmatitas</span> <span class="pill">✔ Piezoeléctrico</span></p>
+</div>
+</div>
+
 <div class="container">
 <div class="card" id="intro">
 <h2>1. Introducción</h2>
-<p>La turmalina negra, conocida como chorlo o schorl, es la variedad más común del grupo de la turmalina. Elegí estudiarla porque es un mineral muy importante en geología: nos ayuda a reconocer pegmatitas, procesos hidrotermales y ambientes ricos en boro. En campo, es uno de los minerales negros que más se confunde con otros, por eso aprender a identificarlo es fundamental para un geólogo.</p>
+<p>El grupo de la turmalina es uno de los más complejos de la mineralogía por su química variable. Dentro de ese grupo, el <b>chorlo</b> es el término rico en hierro, de color negro, y el más abundante en la naturaleza.</p>
+<p>En este trabajo presento el estudio de mi muestra: su descripción macroscópica, sus propiedades físicas, ópticas y químicas, su génesis y su importancia geológica. El objetivo no es hablar de “energías”, sino entenderlo como lo que es: un <b>borosilicato complejo</b> que nos cuenta la historia de la roca donde se formó.</p>
+<div class="callout"><b>💡 Idea clave del trabajo:</b> Si encuentras turmalina negra en campo, no estás frente a un mineral cualquiera: estás frente a una evidencia de que esa roca pasó por un proceso magmático o hidrotermal rico en boro.</div>
 </div>
+
 <div class="card" id="ficha">
-<h2>2. Ficha Técnica</h2>
+<h2>2. Ficha Técnica Completa</h2>
 <table>
 <tr><th>Propiedad</th><th>Descripción</th></tr>
 <tr><td><b>Nombre</b></td><td>Turmalina negra / Chorlo / Schorl</td></tr>
-<tr><td><b>Fórmula química</b></td><td>NaFe3Al6(Si6O18)(BO3)3(OH)4</td></tr>
-<tr><td><b>Sistema cristalino</b></td><td>Trigonal</td></tr>
-<tr><td><b>Hábito</b></td><td>Prismático alargado, con estrías verticales muy marcadas</td></tr>
+<tr><td><b>Fórmula química</b></td><td>NaFe<sub>3</sub>Al<sub>6</sub>(Si<sub>6</sub>O<sub>18</sub>)(BO<sub>3</sub>)<sub>3</sub>(OH)<sub>4</sub></td></tr>
+<tr><td><b>Clase</b></td><td>Silicatos - Ciclosilicatos / Borosilicatos</td></tr>
+<tr><td><b>Sistema cristalino</b></td><td>Trigonal - Grupo espacial R3m</td></tr>
+<tr><td><b>Hábito</b></td><td>Prismático alargado, con estrías verticales muy marcadas, sección transversal triangular redondeada</td></tr>
 <tr><td><b>Color</b></td><td>Negro intenso, opaco</td></tr>
-<tr><td><b>Raya</b></td><td>Gris parduzca</td></tr>
-<tr><td><b>Brillo</b></td><td>Vítreo a resinoso</td></tr>
-<tr><td><b>Dureza Mohs</b></td><td>7 - 7.5</td></tr>
-<tr><td><b>Densidad</b></td><td>3.18 - 3.22 g/cm3</td></tr>
-<tr><td><b>Exfoliación</b></td><td>Imperfecta</td></tr>
+<tr><td><b>Raya</b></td><td>Gris parduzca a incolora</td></tr>
+<tr><td><b>Brillo</b></td><td>Vítreo a resinoso, a veces mate por alteración</td></tr>
+<tr><td><b>Dureza Mohs</b></td><td>7 - 7.5 (no se raya con navaja, raya al vidrio)</td></tr>
+<tr><td><b>Densidad</b></td><td>3.18 - 3.22 g/cm³</td></tr>
+<tr><td><b>Exfoliación</b></td><td>Imperfecta / Mala</td></tr>
 <tr><td><b>Fractura</b></td><td>Concoidea a irregular</td></tr>
-<tr><td><b>Transparencia</b></td><td>Opaca, a veces translúcida en bordes delgados</td></tr>
-<tr><td><b>Propiedades especiales</b></td><td>Piezoeléctrica y piroeléctrica</td></tr>
+<tr><td><b>Transparencia</b></td><td>Opaca, a veces translúcida en bordes muy delgados</td></tr>
+<tr><td><b>Propiedades especiales</b></td><td>Piezoeléctrica y piroeléctrica: genera carga al presionarla o calentarla</td></tr>
 </table>
+<p style="font-size:13px;color:#999">Fuente: Klein & Dutrow (2008), Dana (1997), Mindat.org</p>
 </div>
+
 <div class="card" id="muestra">
-<h2>3. Descripción de Mi Muestra</h2>
-<img src="turmalina.jpg" alt="Turmalina Negra - Maribel Condori Apaza">
-<p>En esta muestra observé un cristal prismático grande, de color negro intenso, con estrías longitudinales muy marcadas en las caras. La parte superior es rugosa por fractura y las caras laterales tienen brillo vítreo. Está montada en un soporte negro para exhibición.</p>
-<p>En el laboratorio la identifiqué por su color negro, su dureza (no se raya con navaja), sus estrías y su forma prismática alargada, que son características de la turmalina negra.</p>
+<h2>3. Descripción de Mi Muestra — Observación Directa</h2>
+<img src="turmalina.jpg" alt="Muestra principal" style="width:100%;border-radius:12px;border:1px solid #333">
+<p><b>Figura 1 — Mi muestra.</b> Cristal prismático grande de chorlo, montado en soporte negro para exhibición. Fotografía propia, Maribel Condori Apaza.</p>
+<h3>Lo que observé en laboratorio:</h3>
+<ul>
+<li><b>Forma:</b> Prisma alargado, bien desarrollado, con caras laterales planas y estrías longitudinales que se sienten al tacto. Esa es la característica que más me ayudó a identificarla.</li>
+<li><b>Color y brillo:</b> Negro intenso y opaco, con brillo vítreo en las caras laterales cuando le da la luz. En la parte superior se ve rugoso por fractura.</li>
+<li><b>Dureza:</b> Intenté rayarlo con navaja y no se rayó. Eso descarta biotita y hornblenda, que son más blandas.</li>
+<li><b>Peso:</b> Se siente pesado para su tamaño, coherente con su densidad de 3.2 g/cm³.</li>
+<li><b>Fractura:</b> Irregular en la parte superior, sin exfoliación perfecta. No se parte en láminas como la mica.</li>
+</ul>
+<div class="callout"><b>🔍 Cómo la identifiqué:</b> Color negro + prisma con estrías + dureza 7 + sin exfoliación en láminas = Turmalina negra. Si hubiera sido biotita, se hubiera partido en láminas. Si hubiera sido hornblenda, no tendría estrías tan marcadas.</div>
 </div>
+
+<div class="card" id="galeria">
+<h2>4. Galería Descrita — Para entender el mineral en diferentes escalas</h2>
+<p>Cada imagen muestra una característica que un geólogo debe reconocer en campo o en laboratorio.</p>
+<div class="gallery">
+<figure>
+<img src="https://immagina.re/static/images/crystals/black_tourmaline_striated_crystal.png" alt="Estrías">
+<figcaption><b>Figura 2 — Estrías longitudinales (detalle clave)</b>Las estrías verticales son la huella digital de la turmalina. Ningún otro mineral negro común las tiene tan marcadas. En mi muestra se ven igual, recorriendo todo el prisma.</figcaption>
+</figure>
+<figure>
+<img src="https://i.etsystatic.com/55617316/r/il/99439a/6673490691/il_1080xN.6673490691_3afz.jpg" alt="Agregado">
+<figcaption><b>Figura 3 — Agregado de cristales de chorlo</b>En la naturaleza el chorlo no siempre aparece solo: forma agregados de prismas que crecen juntos, cruzados o en abanico, dentro de pegmatitas.</figcaption>
+</figure>
+<figure>
+<img src="https://i.etsystatic.com/65380154/r/il/af49ce/8028106865/il_600x600.8028106865_m3zn.jpg" alt="Pegmatita">
+<figcaption><b>Figura 4 — Chorlo en pegmatita (cuarzo + feldespato)</b>Así se ve en su roca madre: cristales negros dentro de una matriz clara de cuarzo y feldespato. Esa asociación es típica de pegmatitas graníticas ricas en boro.</figcaption>
+</figure>
+<figure>
+<img src="https://www.geologynorth.uk/wp-content/uploads/2015/02/3C.2b-Tourmaline-XP.jpg" alt="Lámina delgada">
+<figcaption><b>Figura 5 — Lámina delgada en luz polarizada cruzada (XPL)</b>En microscopio, la turmalina muestra colores de interferencia vivos (amarillos, verdes, magentas) y pleocroísmo fuerte. En luz plana se ve verde oscuro a marrón.</figcaption>
+</figure>
+</div>
+</div>
+
+<div class="card" id="optica">
+<h2>5. Propiedades Físicas y Ópticas — Lo que se ve en microscopio</h2>
+<h3>En muestra de mano</h3>
+<p>Dureza alta, densidad alta, sin exfoliación. Esa combinación ya lo separa de la mayoría de minerales negros.</p>
+<h3>En lámina delgada (lo que aprendí en el curso)</h3>
+<ul>
+<li><b>Pleocroísmo:</b> Muy fuerte. Al girar la platina, cambia de verde oscuro a marrón claro. Es una de las pruebas ópticas más claras.</li>
+<li><b>Relieve:</b> Alto. Se ve bien marcado frente al bálsamo.</li>
+<li><b>Extinción:</b> Paralela en secciones prismáticas.</li>
+<li><b>Colores de interferencia:</b> De segundo orden, vivos y llamativos en XPL.</li>
+<li><b>Forma en lámina:</b> Prismas alargados, a veces con sección triangular.</li>
+</ul>
+</div>
+
 <div class="card">
-<h2>4. Propiedades Físicas y Ópticas</h2>
-<p>Es un mineral duro (7 - 7.5), pesado para su tamaño y sin exfoliación perfecta. En lámina delgada presenta pleocroísmo fuerte, con colores verde oscuro a marrón, lo que ayuda mucho a identificarlo en microscopio.</p>
-</div>
-<div class="card">
-<h2>5. Composición Química y Cristalografía</h2>
-<p>Es un borosilicato complejo de sodio, hierro y aluminio. El hierro es el que le da el color negro. Su estructura es trigonal, grupo espacial R3m.</p>
-</div>
-<div class="card" id="genesis">
-<h2>6. Génesis y Ambiente de Formación</h2>
-<p>Se forma en pegmatitas graníticas, granitos, esquistos y gneises, en ambientes magmáticos e hidrotermales ricos en boro. Se asocia a cuarzo, feldespato, moscovita, berilo y granate.</p>
-</div>
-<div class="card" id="yacimientos">
-<h2>7. Yacimientos</h2>
-<p><b>Mundiales:</b> Brasil (Minas Gerais), Madagascar, Estados Unidos, Afganistán, Namibia.</p>
-<p><b>En Perú:</b> Se encuentra en pegmatitas de la Cordillera Oriental y en rocas metamórficas, asociada a granitos y esquistos.</p>
-</div>
-<div class="card" id="usos">
-<h2>8. Usos e Importancia Geológica</h2>
-<p>Como mineral indicador de pegmatitas y de procesos hidrotermales. Como gema de colección cuando es de buena calidad. Uso industrial por sus propiedades piezoeléctricas y piroeléctricas. Importancia en exploración minera como indicador de boro.</p>
-</div>
-<div class="card">
-<h2>9. Cómo diferenciarla de otros minerales negros</h2>
+<h2>6. Composición Química y Cristalografía</h2>
+<p>La turmalina es un <b>borosilicato complejo</b>. Su fórmula general es muy variable porque admite sustituciones de Na, Ca, Fe, Mg, Li, Al. En el chorlo, el hierro (Fe²⁺) domina y es el responsable del color negro intenso.</p>
+<p><b>Estructura:</b> Anillos de 6 tetraedros de SiO₄ (Si₆O₁₈), unidos a triángulos de BO₃ y octaedros de Al y Fe. Esa estructura en anillos le da su simetría trigonal y su hábito prismático.</p>
 <table>
-<tr><th>Mineral</th><th>Dureza</th><th>Cómo diferenciarlo</th></tr>
-<tr><td><b>Turmalina negra</b></td><td>7 - 7.5</td><td>Prismas con estrías verticales, no se raya con navaja</td></tr>
-<tr><td><b>Biotita</b></td><td>2.5 - 3</td><td>Láminas flexibles, se raya fácil, brillo micáceo</td></tr>
-<tr><td><b>Hornblenda</b></td><td>5 - 6</td><td>Prismas sin estrías, exfoliación en 2 direcciones</td></tr>
-<tr><td><b>Augita</b></td><td>5 - 6</td><td>Prismas cortos, sin estrías, brillo vítreo</td></tr>
+<tr><th>Elemento</th><th>Papel en el mineral</th></tr>
+<tr><td>Na</td><td>Ocupa el sitio X, estabiliza la estructura</td></tr>
+<tr><td>Fe</td><td>Da el color negro, aumenta la densidad</td></tr>
+<tr><td>Al</td><td>Forma octaedros, da dureza y estabilidad</td></tr>
+<tr><td>B (Boro)</td><td>Elemento clave: sin boro no hay turmalina</td></tr>
+<tr><td>Si</td><td>Forma los anillos de tetraedros</td></tr>
 </table>
 </div>
-<div class="card" id="conclusion">
-<h2>10. Conclusión Personal</h2>
-<p>Al estudiar esta muestra aprendí que la turmalina negra no se identifica solo por ser negra, sino por su forma prismática, sus estrías y su dureza. Para un geólogo, saber identificarla en campo es importante porque nos indica que estamos en una zona de pegmatitas o de alteración hidrotermal con boro, lo que puede ser clave en exploración minera.</p>
+
+<div class="card" id="genesis">
+<h2>7. Génesis y Ambiente de Formación</h2>
+<p>La turmalina negra se forma donde hay <b>boro</b> disponible en fluidos magmáticos o hidrotermales.</p>
+<div class="timeline">
+<div><b>1. Pegmatitas graníticas</b><br>El ambiente más típico. En las últimas etapas de cristalización de un granito, quedan fluidos ricos en boro, agua y elementos incompatibles. Ahí cristaliza el chorlo junto a cuarzo, feldespato potásico, moscovita y berilo.</div>
+<div><b>2. Granitos y aplitas</b><br>Como mineral accesorio, en granitos peralumínicos, en venas y diques.</div>
+<div><b>3. Rocas metamórficas</b><br>En esquistos y gneises, por metasomatismo de boro. El boro migra con fluidos y forma turmalina en las rocas encajantes.</div>
+<div><b>4. Venas hidrotermales</b><br>En fracturas por donde circulan fluidos calientes ricos en boro.</div>
 </div>
+<p><b>Asociación mineral típica:</b> Cuarzo, feldespato, moscovita, berilo, granate, apatito, casiterita.</p>
+</div>
+
+<div class="card" id="yacimientos">
+<h2>8. Yacimientos — Mundial y en Perú</h2>
+<h3>Mundiales</h3>
+<p><b>Brasil (Minas Gerais):</b> El más famoso, pegmatitas con turmalinas de todos los colores, incluido chorlo gigante. <b>Madagascar:</b> Pegmatitas de clase mundial. <b>Estados Unidos (California, Maine):</b> Pegmatitas históricas. <b>Afganistán y Namibia:</b> Pegmatitas con cristales de colección.</p>
+<h3>En Perú</h3>
+<p>En Perú se encuentra en pegmatitas de la <b>Cordillera Oriental</b> y en rocas metamórficas de la Cordillera, asociada a granitos y esquistos. En la zona de Puno y Cusco hay granitos peralumínicos donde es posible encontrar chorlo como mineral accesorio. Para un geólogo peruano, reconocerlo en campo es importante porque indica zonas de pegmatitas que pueden tener berilo, litio o estaño asociados.</p>
+</div>
+
 <div class="card">
-<h2>Referencias - APA 7</h2>
-<p>Klein, C. y Dutrow, B. (2008). <i>Manual de mineralogía</i>. Reverté.</p>
-<p>Dana, J. D. (1997). <i>Manual de mineralogía</i>. Reverté.</p>
-<p>Mindat.org. (2026). <i>Schorl - Turmalina negra</i>. https://www.mindat.org</p>
-<p>Webmineral. (2026). <i>Schorl mineral data</i>. http://webmineral.com</p>
+<h2>9. Usos e Importancia Geológica</h2>
+<ul>
+<li><b>Indicador geológico:</b> Indica pegmatitas, fluidos hidrotermales y anomalías de boro. En exploración, su presencia es una guía.</li>
+<li><b>Gema y colección:</b> Aunque el chorlo negro no es tan usado en joyería como la turmalina verde o rosa, los cristales bien formados son muy cotizados por coleccionistas.</li>
+<li><b>Propiedades piezoeléctricas y piroeléctricas:</b> Al presionarla o calentarla genera carga eléctrica. Se ha estudiado para sensores y aplicaciones industriales.</li>
+<li><b>Investigación:</b> Su química ayuda a entender la evolución de magmas y fluidos.</li>
+</ul>
+</div>
+
+<div class="card">
+<h2>10. Cómo diferenciarla de otros minerales negros — Tabla comparativa</h2>
+<table>
+<tr><th>Mineral</th><th>Dureza</th><th>Forma / Clave</th><th>Prueba rápida</th></tr>
+<tr><td><b>Turmalina negra</b></td><td>7 - 7.5</td><td>Prisma con estrías verticales</td><td>No se raya con navaja, estrías al tacto</td></tr>
+<tr><td><b>Biotita</b></td><td>2.5 - 3</td><td>Láminas flexibles, micácea</td><td>Se parte en láminas, se raya con uña</td></tr>
+<tr><td><b>Hornblenda</b></td><td>5 - 6</td><td>Prisma sin estrías, verde oscuro</td><td>Se raya con navaja, exfoliación en 2 direcciones</td></tr>
+<tr><td><b>Augita</b></td><td>5 - 6</td><td>Prisma corto, sin estrías</td><td>Se raya con navaja, sin estrías</td></tr>
+<tr><td><b>Magnetita</b></td><td>5.5 - 6.5</td><td>Masivo, sin prismas</td><td>Es magnética, la turmalina no</td></tr>
+</table>
+</div>
+
+<div class="card" id="metodo">
+<h2>11. Metodología de mi trabajo</h2>
+<p>Este trabajo lo realicé en 4 pasos, como se hace en Mineralogía:</p>
+<ol>
+<li><b>Observación macroscópica:</b> Describí color, brillo, forma, dureza, raya y fractura con lupa y navaja.</li>
+<li><b>Pruebas físicas:</b> Dureza con escala de Mohs, densidad por peso, prueba de raya en porcelana.</li>
+<li><b>Revisión bibliográfica:</b> Consulté Klein & Dutrow, Dana y bases de datos como Mindat y Webmineral para confirmar la fórmula y propiedades ópticas.</li>
+<li><b>Comparación:</b> Comparé mi muestra con fotos de referencia y con otros minerales negros para no confundirla.</li>
+</ol>
+</div>
+
+<div class="card" id="conclusion">
+<h2>12. Conclusión Personal</h2>
+<p>Al estudiar esta muestra aprendí que la turmalina negra no se identifica solo por ser negra. Lo que realmente la define son sus <b>estrías, su dureza y su forma prismática</b>. Antes de este trabajo, yo también la hubiera confundido con cualquier mineral negro.</p>
+<p>Para un geólogo, saber identificarla en campo es importante porque nos dice que estamos en una zona con boro y con procesos magmáticos o hidrotermales. Eso puede llevarnos a encontrar pegmatitas con minerales de interés económico.</p>
+<p>Este trabajo me ayudó a practicar la observación sistemática que debe tener un geólogo: no adivinar, sino describir, probar y comparar.</p>
+<p><i>— Maribel Condori Apaza</i></p>
+</div>
+
+<div class="card">
+<h2>Referencias — APA 7.ª ed.</h2>
+<p>Klein, C. y Dutrow, B. (2008). <i>Manual de mineralogía</i> (4.ª ed.). Reverté.</p>
+<p>Dana, J. D., Hurlbut, C. S. y Klein, C. (1997). <i>Manual de mineralogía</i>. Reverté.</p>
+<p>Mindat.org. (2026). <i>Schorl — Turmalina negra</i>. https://www.mindat.org/min-3563.html</p>
+<p>Webmineral. (2026). <i>Schorl mineral data</i>. http://webmineral.com/data/Schorl.shtml</p>
+<p>Deer, W. A., Howie, R. A. y Zussman, J. (2013). <i>An introduction to the rock-forming minerals</i>. Mineralogical Society.</p>
 </div>
 </div>
-<footer>Elaborado por Maribel Condori Apaza - Ingeniería Geológica, UNA Puno - 2026</footer>
+<footer>
+<b>Elaborado por Maribel Condori Apaza</b><br>
+Ingeniería Geológica • Universidad Nacional del Altiplano - Puno • 2026<br>
+Trabajo Final de Semestre - Mineralogía
+</footer>
 </body>
 </html>
